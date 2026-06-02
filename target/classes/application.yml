@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: cafe-andino
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/cafe
+    username: postgres
+    password: 12345
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 2
+      connection-timeout: 30000
+      pool-name: CafeAndinoPool
+
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: update  # update = crea/altera tablas sin borrar datos
+    show-sql: true
+    properties:
+      hibernate.format_sql: true
+
+server:
+  port: 8080
+
+logging:
+  level:
+    org.hibernate.SQL: DEBUG
+    bo.cafeandino: INFO

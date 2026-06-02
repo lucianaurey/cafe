@@ -1,0 +1,13 @@
+C:\visualcode\cafe\src\main\java\bo\cafeandino\controller\ProductoController.java
+C:\visualcode\cafe\src\main\java\bo\cafeandino\model\Producto.java
+C:\visualcode\cafe\src\main\java\bo\cafeandino\repository\ProductoRepository.java
+C:\visualcode\cafe\src\main\java\bo\cafeandino\dto\ProductoDTO.java
+C:\visualcode\cafe\src\main\java\bo\cafeandino\repository\CategoriaRepository.java
+C:\visualcode\cafe\src\main\java\bo\cafeandino\CafeAndinoApplication.java
+C:\visualcode\cafe\src\main\java\bo\cafeandino\exception\GlobalExceptionHandler.java
+C:\visualcode\cafe\src\main\java\bo\cafeandino\controller\PedidoController.java
+C:\visualcode\cafe\src\main\java\bo\cafeandino\model\Pedido.java
+C:\visualcode\cafe\src\main\java\bo\cafeandino\service\ProductoService.java
+C:\visualcode\cafe\src\main\java\bo\cafeandino\model\Categoria.java
+C:\visualcode\cafe\src\main\java\bo\cafeandino\config\CorsConfig.java
+C:\visualcode\cafe\src\main\java\bo\cafeandino\repository\PedidoRepository.java

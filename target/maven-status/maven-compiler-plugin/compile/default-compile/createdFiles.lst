@@ -1,0 +1,17 @@
+bo\cafeandino\controller\PedidoController.class
+bo\cafeandino\dto\ProductoDTO.class
+bo\cafeandino\repository\PedidoRepository.class
+bo\cafeandino\model\Categoria.class
+bo\cafeandino\config\CorsConfig$1.class
+bo\cafeandino\model\Producto$ProductoBuilder.class
+bo\cafeandino\model\Pedido$PedidoBuilder.class
+bo\cafeandino\config\CorsConfig.class
+bo\cafeandino\model\Pedido.class
+bo\cafeandino\CafeAndinoApplication.class
+bo\cafeandino\service\ProductoService.class
+bo\cafeandino\model\Pedido$Estado.class
+bo\cafeandino\repository\CategoriaRepository.class
+bo\cafeandino\exception\GlobalExceptionHandler.class
+bo\cafeandino\model\Producto.class
+bo\cafeandino\repository\ProductoRepository.class
+bo\cafeandino\controller\ProductoController.class
